@@ -1,0 +1,319 @@
+@media all { /* Обнуление css для всех типов браузеров*/
+    * {
+        padding: 0;
+        margin: 0;
+        border: 0;
+    }
+    *,*:before,*:after{
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+    }
+    :focus,:active{outline: none;}
+    a:focus,a:active{outline: none;}
+    nav,footer,header,aside{display: block;}
+    html,body{
+        height: 100%;
+        width: 100%;
+        font-size: 100%;
+        line-height: 1;
+        font-size: 14px;
+        -ms-text-size-adjust: 100%;
+        -moz-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+    }
+    input,button,textarea{font-family:inherit;}
+    input::-ms-clear{display: none;}
+    button{cursor: pointer;}
+    button::-moz-focus-inner {padding:0;border:0;}
+    a, a:visited{text-decoration: none;}
+    a:hover{text-decoration: none;}
+    ul li{list-style: none;}
+    img{vertical-align: top;}
+    h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: 400; display: none;}
+}
+
+@media all { /* Шрифты */
+    @font-face {
+        font-family: '1';
+        src: url('./fonts/InterTight-Light.ttf');
+    }
+}
+
+
+:root {
+    --body-background: #373737; /* Цвет заднего фона*/
+}
+
+* {
+    color: #FFFFFF;
+    font-family: '1';
+}
+
+body {
+    background-color: var(--body-background);
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+@media all { /* BOX */
+    
+    .box {
+        display: inline-block;
+        border: 2px solid #777777;
+        padding: 2.5px;
+        margin-bottom: 20px;
+    }
+
+    .box .content {
+        display: flex;
+        align-items: center;
+    }
+
+
+
+    .box * {
+        font-size: 20px;
+    }
+
+    .box .b {
+        border: 2px solid #777777;
+        display: flex;
+        align-items: center;
+        height: 30px;
+        margin-left: 2.5px;
+    }
+
+    .box .b .l {
+        height: 100%;
+        width: 2px;
+        background-color: #777777;
+    }
+
+    .box .name_b {
+        background-color: #555555;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding: 0px 5px 0px 5px;
+    }
+
+    .box .b input {
+        background-color: #171717;
+        width: 70px;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding: 0px 5px 0px 5px;
+    }
+
+    .box .b button {
+        width: 30px;
+        height: 100%;
+        background-color: #555555;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .box .b button:hover {
+        background-color: #606060;
+    }
+
+    .box .b button img {
+        height: 80%;
+        width: auto;
+    }
+}
+
+.panel {
+    display: flex;
+}
+
+.panel input {
+    height: 40px;
+    border: 2px solid #777777;
+    background: rgba(0, 0, 0, 0);
+    font-size: 20px;
+    padding: 0px 5px 0px 10px;
+    margin-left: 10px;
+}
+
+@media all { /* Панель */
+    .panel {
+        display: flex;
+    }
+
+    .panel .button_control {
+        height: 40px;
+        width: 80px;
+        border: 2px solid #777777;
+        background: rgba(0, 0, 0, 0);
+        position: relative;
+    }
+
+    .panel .button_control p {
+        width: 50%;
+        height: 100%;
+        background: #555555;
+        position: absolute;
+        left: 0px;
+        top: 0px;
+    }
+
+    .panel .button_control_start {
+        border: 2px solid #3e713c;
+    }
+
+    .panel .button_control_start p {
+        position: absolute;
+        right: 0px;
+        left: auto;
+        top: 0px;
+        background: #448e41;
+    }
+
+    .panel input {
+        height: 40px;
+        border: 2px solid #777777;
+        background: rgba(0, 0, 0, 0);
+        font-size: 20px;
+        padding: 0px 5px 0px 10px;
+        margin-left: 10px;
+    }
+
+    .panel .add_url {
+        width: 40px;
+        height: 40px;
+        background: rgba(0, 0, 0, 0);
+        border: 2px solid #777777;
+        margin-left: 10px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .panel .add_url:hover {
+        background-color: #434343;
+    }
+
+    .panel .add_url .l1 {
+        position: absolute;
+        width: 60%;
+        height: 2px;
+        background-color: #7c7c7c;
+    }
+    .panel .add_url .l2 {
+        position: absolute;
+        width: 60%;
+        height: 2px;
+        background-color: #777777;
+        transform: rotate(90deg);
+    }
+}
+
+@media all { /* time_error */
+    .time_error {
+        margin-top: 20px;
+        display: flex;
+    }
+
+    .time_error .time {
+        font-size: 20px;
+    }
+
+    .time_error .error {
+        font-size: 20px;
+        color: #E55050;
+        margin-left: 20px;
+    }
+}
+
+@media all { /* configs */
+    .configs {
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    .configs .config {
+        border: 2px solid #777777;
+        width: 650px;
+    }
+
+    .configs .config_right {
+        border: 2px solid #3d8c4e !important;
+    }
+
+    .configs .config .name_config {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 40px;
+        margin-right: 2.5px;
+        margin-left: 10px;
+    }
+
+    .configs .config .name_config .buttons {
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .configs .config .name_config .buttons button {
+        height: 85%;
+        width: 35px;
+        border: 2px solid #777777;
+        margin-left: 2.5px;
+        background-color: #555555;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .configs .config .name_config .buttons button img {
+        height: 80%;
+        width: auto;
+    }
+
+    .configs .config .name_config .buttons button .arrow {
+        height: auto !important;
+        width: 70% !important;
+        transform: rotate(180deg);
+    }
+
+    .configs .config .name_config .buttons button:hover {
+        background-color: #606060;
+    }
+
+    .configs .config .c {
+        height: 40px;
+        display: flex;
+        align-items: center;
+        padding-left: 10px;
+        cursor: pointer;
+    }
+
+    .configs .config .c_right {
+        background-color: rgb(37, 143, 31, 0.25);
+    }
+
+    .configs .config .c:hover {
+        background-color: rgb(37, 143, 31, 0.5);
+    }
+
+    .configs .config .l {
+        width: 100%;
+        height: 2px;
+        background-color: #777777;
+    }   
+}
+
+.api_status {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 2.5px;
+    background-color: rgb(81, 81, 255);
+}

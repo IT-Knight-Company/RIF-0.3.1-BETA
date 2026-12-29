@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <script src="./zoom.js"></script>
+    <script src="./index.js" type="module"></script>
+    <title>RIF-0.3.1-BETA</title>
+</head>
+<body>
+    <div class="panel" id="passwordPanel">
+        <input type="text" style="width: 600px;" id="password" placeholder="PASSWORD">
+    </div>
+    <div class="content" style="display: none;" id="content">
+        <div class="api_status" id="apiStatus" style="display: none;"></div>
+        <div class="box">
+            <div class="content">
+                <p>Local IP:</p>
+                <div class="b">
+                    <div class="name_b" id="localIp">192.168.00.00</div>
+                    <div class="l"></div>
+                    <button id="copyLocalIp"><img src="./img/copy.svg" alt="copy"></button>
+                </div>
+            </div>
+        </div>
+        <div class="box">
+            <div class="content">
+                <p>Public IP:</p>
+                <div class="b">
+                    <div class="name_b" id="publicIp">00.00.00.00</div>
+                    <div class="l"></div>
+                    <button id="copyPublicIp"><img src="./img/copy.svg" alt="copy"></button>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="box">
+            <div class="content">
+                <p>XRAY V26.6.27</p>
+                <div class="b">
+                    <div class="name_b">SOCKS:</div>
+                    <div class="l"></div>
+                    <input type="text" id="xraySocksPort">
+                    <div class="l"></div>
+                    <button id="copyXraySocksPort"><img src="./img/copy.svg" alt="copy"></button>
+                    <div class="l"></div>
+                    <button id="generateXraySocksPort"><img src="./img/generate.svg" alt="generate"></button>
+                </div>
+                <div class="b">
+                    <div class="name_b">HTTP:</div>
+                    <div class="l"></div>
+                    <input type="text" id="xrayHttpPort">
+                    <div class="l"></div>
+                    <button id="copyXrayHttpPort"><img src="./img/copy.svg" alt="copy"></button>
+                    <div class="l"></div>
+                    <button id="generateXrayHttpPort"><img src="./img/generate.svg" alt="generate"></button>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="box" id="mtproto">
+            <div class="content">
+                <p>MTPROTO V2.2.7</p>
+                <div class="b">
+                    <div class="name_b">PORT:</div>
+                    <div class="l"></div>
+                    <input type="text" id="mtprotoPort">
+                    <div class="l"></div>
+                    <button id="copyMtprotoPort"><img src="./img/copy.svg" alt="copy"></button>
+                    <div class="l"></div>
+                    <button id="generateMtprotoPort"><img src="./img/generate.svg" alt="generate"></button>
+                </div>
+                <div class="b">
+                    <div class="name_b">SECRET:</div>
+                    <div class="l"></div>
+                    <input type="text" style="width: 300px;" id="mtprotoSecret">
+                    <div class="l"></div>
+                    <button id="copyMtprotoSecret"><img src="./img/copy.svg" alt="copy"></button>
+                    <div class="l"></div>
+                    <button id="generateMtprotoSecret"><img src="./img/generate.svg" alt="generate"></button>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="panel">
+            <button class="button_control" id="process"> <p></p> </button>
+            <input type="text" class="URL" placeholder="URL" id="url" style="width: 350px;">
+            <input type="text" class="NAME" placeholder="NAME URL" id="nameUrl">
+            <button class="add_url" id="addUrl"><div class="l1"></div><div class="l2"></div></button>
+        </div>
+        <div class="time_error">
+            <div class="time" id="time">00:00:00</div>
+            <div class="error" id="errorBlock">-</div>
+        </div>
+        <div class="configs_block" id="configsBlock"> </div>
+        <!--
+        <div class="configs">
+            <div class="config">
+                <div class="name_config">
+                    <div class="name">Lite VPN</div>
+                    <div class="buttons">
+                        <button><img src="./img/arrow.svg" alt="arrow" class="arrow"></button>
+                        <button><img src="./img/generate.svg" alt="generate"></button>
+                        <button><img src="./img/basket.svg" alt="basket"></button>
+                    </div>
+                </div>
+                <div class="l"></div>
+                <div class="c">
+                    Франквуд 1
+                </div>
+                <div class="l"></div>
+                <div class="c">
+                    Франквуд 1
+                </div>
+                <div class="l"></div>
+                <div class="c">
+                    Франквуд 1
+                </div>
+            </div>
+        </div>
+        -->
+    </div>
+</body>
+</html>
